@@ -1,4 +1,4 @@
-FROM node:20.17.0-alpine3.20 AS dev-deps
+FROM node:26.15.1-alpine3.24 AS dev-deps
 
 LABEL org.opencontainers.image.source=https://github.com/ASJordi/web
 LABEL org.opencontainers.image.description="personal-website"
@@ -8,7 +8,7 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm install
 
-FROM node:20.17.0-alpine3.20 AS build
+FROM node:26.15.1-alpine3.24 AS build
 WORKDIR /app
 COPY --from=dev-deps /app/node_modules ./node_modules
 COPY . .
