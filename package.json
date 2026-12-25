@@ -13,7 +13,7 @@
     "prepare": "husky install"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=18.20.8"
   },
   "author": "Jordi Ayala",
   "license": "ISC",
@@ -35,24 +35,24 @@
     "website"
   ],
   "dependencies": {
-    "@astrojs/mdx": "3.1.5",
-    "@astrojs/rss": "4.0.7",
-    "@astrojs/sitemap": "3.1.6",
-    "@astrojs/tailwind": "5.1.0",
-    "astro": "4.16.16",
-    "daisyui": "4.12.10",
+    "@astrojs/mdx": "4.3.14",
+    "@astrojs/rss": "4.0.15",
+    "@astrojs/sitemap": "3.7.0",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "5.18.2",
+    "daisyui": "5.8.3",
     "dayjs": "1.11.13",
     "markdown-it": "14.1.0",
     "path-browserify": "1.0.1",
     "sanitize-html": "2.13.0",
-    "sharp": "0.32.6",
-    "tailwindcss": "3.4.10",
-    "zod": "3.23.8"
+    "sharp": "0.34.5",
+    "tailwindcss": "4.3.5",
+    "zod": "3.25.76"
   },
   "devDependencies": {
     "@commitlint/cli": "19.4.1",
     "@commitlint/config-conventional": "19.4.1",
-    "@tailwindcss/typography": "0.5.15",
+    "@tailwindcss/typography": "0.5.20",
     "@typescript-eslint/eslint-plugin": "5.62.0",
     "@typescript-eslint/parser": "5.62.0",
     "eslint": "8.57.1",

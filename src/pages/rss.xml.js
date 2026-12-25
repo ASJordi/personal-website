@@ -17,9 +17,9 @@ export async function GET() {
 				title: post.data.title,
 				pubDate: post.data.pubDate,
 				description: post.data.description,
-				link: `/blog/${post.slug}/`,
+				link: `/blog/${post.id}/`,
 				categories: post.data.tags,
-				content: sanitizeHtml(parser.render(post.body)),
+				content: sanitizeHtml(parser.render(post.body || '')),
 				...post.data,
 			};
 		}),
