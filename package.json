@@ -2,7 +2,7 @@
   "name": "personal_website_asjordi",
   "description": "Personal website and blog built with Astro, deployed on Firebase using GitHub Actions.",
   "type": "module",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "private": true,
   "scripts": {
     "dev": "astro dev",
